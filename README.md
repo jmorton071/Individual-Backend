@@ -16,11 +16,12 @@ Instructions for Running the Project <br />
   1. Download from GitHub
   2. Open in VSCode
   3. Open terminal
-  4. Type "npm run dev"
+  4. Install Node modules
+  5. Type "npm run dev"<br />
 How to Test the API:
   1. Open Thunderclient
   2. Use a "Put," "Get," "Post," or "Delete" request
-  3. Fill in body if put/post
+  3. Fill in body if put/post<br />
 Challenges: <br />
   I had a lot of trouble getting the different modules to interact with one another properly. I realized the majority of the problem was that I had typos in the code, for example "changed" instead of "changes," which led to errors and glitches.
 Future Improvements: <br />
