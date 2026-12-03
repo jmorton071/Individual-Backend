@@ -26,9 +26,9 @@ Future Improvements:
   I would like to include a way to count the number of units remaining. For example, if I could say that fifteen units of a certain item were sold, a counter for how many are in the inventory could keep track.
 
 # Useful Functions
-Method | Endpoint | Description
-GET | /api/inventory | Get all inventory items
-GET | /api/inventory/id | Get inventory item with that ID
-POST | /api/inventory | Create new inventory item
-PUT | /api/inventory/id | Update existing item
+Method | Endpoint | Description <br />
+GET | /api/inventory | Get all inventory items <br />
+GET | /api/inventory/id | Get inventory item with that ID <br />
+POST | /api/inventory | Create new inventory item <br />
+PUT | /api/inventory/id | Update existing item <br />
 DELETE | /api/inventory/id | Remove item from database
